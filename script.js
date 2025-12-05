@@ -3,7 +3,7 @@
    JavaScript
    ======================================== */
 
-// 產品資料
+// 倫敦系列產品資料
 const products = [
     {
         id: 1,
@@ -117,6 +117,124 @@ const products = [
     }
 ];
 
+// 威尼斯系列產品資料
+const veniceProducts = [
+    {
+        id: 101,
+        name: "The San Marco",
+        subtitle: "聖馬可廣場系列",
+        price: 42800,
+        image: "images/series2/Gemini_Generated_Image_jv3w60jv3w60jv3w.png",
+        tag: "威尼斯限定",
+        description: "靈感源自威尼斯聖馬可廣場的壯麗與永恆，The San Marco 是威尼斯系列的旗艦之作。採用義大利橄欖木手工雕琢傘柄，搭配威尼斯金絲刺繡傘面，專為追求義式優雅的品味人士打造。",
+        features: [
+            "傘柄材質：義大利托斯卡尼橄欖木",
+            "傘面材質：義大利絲緞配金絲刺繡",
+            "骨架：18骨黃銅鍍金結構",
+            "直徑：108cm",
+            "收納長度：90cm",
+            "重量：540g",
+            "附贈威尼斯手工皮革傘套",
+            "獨家編號限量發行"
+        ]
+    },
+    {
+        id: 102,
+        name: "The Rialto",
+        subtitle: "里亞托橋系列",
+        price: 36800,
+        image: "images/series2/Gemini_Generated_Image_bwb46cbwb46cbwb4.png",
+        tag: "浪漫首選",
+        description: "以威尼斯最浪漫的里亞托橋為名，The Rialto 完美詮釋了水都的詩意與柔情。選用溫潤的櫻桃木與古銅配件，每一處細節都訴說著亞得里亞海的故事。",
+        features: [
+            "傘柄材質：歐洲野生櫻桃木",
+            "傘面材質：防水絲綢混紡",
+            "骨架：16骨古銅色不鏽鋼",
+            "直徑：105cm",
+            "收納長度：88cm",
+            "重量：490g",
+            "附贈絲絨收納袋"
+        ]
+    },
+    {
+        id: 103,
+        name: "The Murano",
+        subtitle: "慕拉諾玻璃系列",
+        price: 52800,
+        image: "images/series2/Gemini_Generated_Image_fy3wfhfy3wfhfy3w.png",
+        tag: "藝術典藏",
+        description: "向慕拉諾島的玻璃工藝大師致敬，The Murano 是 Aetherium 最具藝術價值的作品。傘柄頂端鑲嵌真正的慕拉諾手工玻璃，由威尼斯藝術家純手工製作，全球限量 100 把。",
+        features: [
+            "傘柄材質：黑檀木鑲嵌慕拉諾玻璃",
+            "傘面材質：義大利高級防水緞面",
+            "骨架：鈦合金鍍玫瑰金",
+            "直徑：110cm",
+            "收納長度：92cm",
+            "重量：520g",
+            "附贈博物館級收藏箱",
+            "全球限量編號證書",
+            "終身保固服務"
+        ]
+    },
+    {
+        id: 104,
+        name: "The Gondola",
+        subtitle: "貢多拉系列",
+        price: 32800,
+        image: "images/series2/Gemini_Generated_Image_j4vrkjj4vrkjj4vr.png",
+        tag: "經典優雅",
+        description: "靈感取自威尼斯經典的貢多拉船，The Gondola 採用與傳統貢多拉相同的黑色調與優雅線條。深邃的午夜藍傘面配上流暢的弧形傘柄，是水都風情的完美詮釋。",
+        features: [
+            "傘柄材質：義大利核桃木",
+            "傘面材質：防潑水斜紋布料",
+            "骨架：16骨碳纖維結構",
+            "直徑：102cm",
+            "收納長度：85cm",
+            "重量：420g",
+            "附贈棉質傘袋"
+        ]
+    },
+    {
+        id: 105,
+        name: "The Carnival",
+        subtitle: "嘉年華系列",
+        price: 38800,
+        image: "images/series2/Gemini_Generated_Image_6xbohi6xbohi6xbo.png",
+        tag: "華麗限定",
+        description: "獻給熱愛威尼斯嘉年華的靈魂，The Carnival 以面具節的神秘與華麗為靈感。特殊的暖色調傘面搭配精緻的黃銅裝飾，讓您在任何場合都散發獨特魅力。",
+        features: [
+            "傘柄材質：歐洲梣木配黃銅裝飾",
+            "傘面材質：義大利織錦緞面",
+            "骨架：20骨不鏽鋼結構",
+            "直徑：106cm",
+            "收納長度：88cm",
+            "重量：510g",
+            "附贈威尼斯風格收納盒"
+        ]
+    },
+    {
+        id: 106,
+        name: "The Caffè Florian",
+        subtitle: "花神咖啡系列",
+        price: 34800,
+        image: "images/series2/Gemini_Generated_Image_vla9tlvla9tlvla9.png",
+        tag: "都會休閒",
+        description: "以威尼斯最古老的花神咖啡館為名，The Caffè Florian 專為享受生活的您而設計。優雅的淺棕色調與精緻做工，完美搭配您悠閒的午後時光。",
+        features: [
+            "傘柄材質：法國白蠟木",
+            "傘面材質：棉麻混紡防水布料",
+            "骨架：14骨輕量化結構",
+            "直徑：100cm",
+            "收納長度：82cm",
+            "重量：380g",
+            "附贈帆布傘袋"
+        ]
+    }
+];
+
+// 合併所有產品供搜尋使用
+const allProducts = [...products, ...veniceProducts];
+
 // 購物車狀態
 let cart = [];
 
@@ -136,13 +254,14 @@ const modalClose = document.getElementById('modalClose');
 // 初始化
 document.addEventListener('DOMContentLoaded', () => {
     renderProducts();
+    renderVeniceProducts();
     setupEventListeners();
     setupHeroSlider();
     setupScrollEffects();
     loadCartFromStorage();
 });
 
-// 渲染產品
+// 渲染倫敦系列產品
 function renderProducts() {
     productGrid.innerHTML = products.map(product => `
         <div class="product-card" data-id="${product.id}">
@@ -159,8 +278,38 @@ function renderProducts() {
         </div>
     `).join('');
 
-    // 綁定產品卡片事件
-    document.querySelectorAll('.product-card').forEach(card => {
+    bindProductEvents('#productGrid');
+}
+
+// 渲染威尼斯系列產品
+function renderVeniceProducts() {
+    const veniceGrid = document.getElementById('veniceProductGrid');
+    if (!veniceGrid) return;
+
+    veniceGrid.innerHTML = veniceProducts.map(product => `
+        <div class="product-card" data-id="${product.id}">
+            <div class="product-image">
+                <img src="${product.image}" alt="${product.name}">
+                <span class="product-tag">${product.tag}</span>
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">${product.name}</h3>
+                <p class="product-subtitle">${product.subtitle}</p>
+                <p class="product-price">NT$ ${product.price.toLocaleString()}</p>
+            </div>
+            <button class="quick-add-btn" data-id="${product.id}">加入購物車</button>
+        </div>
+    `).join('');
+
+    bindProductEvents('#veniceProductGrid');
+}
+
+// 綁定產品卡片事件
+function bindProductEvents(gridSelector) {
+    const grid = document.querySelector(gridSelector);
+    if (!grid) return;
+
+    grid.querySelectorAll('.product-card').forEach(card => {
         card.addEventListener('click', (e) => {
             if (!e.target.classList.contains('quick-add-btn')) {
                 const productId = parseInt(card.dataset.id);
@@ -169,8 +318,7 @@ function renderProducts() {
         });
     });
 
-    // 綁定快速加入購物車按鈕
-    document.querySelectorAll('.quick-add-btn').forEach(btn => {
+    grid.querySelectorAll('.quick-add-btn').forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.stopPropagation();
             const productId = parseInt(btn.dataset.id);
@@ -253,7 +401,7 @@ function toggleCart(show) {
 
 // 打開產品詳情 Modal
 function openProductModal(productId) {
-    const product = products.find(p => p.id === productId);
+    const product = allProducts.find(p => p.id === productId);
     if (!product) return;
 
     productModal.dataset.productId = productId;
@@ -281,7 +429,7 @@ function closeProductModal() {
 
 // 加入購物車
 function addToCart(productId, quantity) {
-    const product = products.find(p => p.id === productId);
+    const product = allProducts.find(p => p.id === productId);
     if (!product) return;
 
     const existingItem = cart.find(item => item.id === productId);

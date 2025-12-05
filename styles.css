@@ -785,6 +785,218 @@ body {
 }
 
 /* ========================================
+   Venice Collection Styles
+   ======================================== */
+
+/* Venice Hero Section */
+.venice-hero-section {
+    position: relative;
+    height: 70vh;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.venice-hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-size: cover;
+    background-position: center;
+}
+
+.venice-hero-bg::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(139, 90, 43, 0.6) 0%,
+        rgba(26, 35, 50, 0.7) 100%
+    );
+}
+
+.venice-hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: var(--color-cream);
+    max-width: 700px;
+    padding: 40px;
+}
+
+.venice-hero-content .section-label {
+    color: #E8D5B7;
+}
+
+.venice-hero-content h2 {
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 300;
+    margin-bottom: 20px;
+    letter-spacing: 8px;
+}
+
+.venice-hero-content p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 40px;
+    opacity: 0.95;
+}
+
+.venice-cta {
+    display: inline-block;
+    padding: 16px 45px;
+    border: 1px solid #E8D5B7;
+    color: #E8D5B7;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    transition: var(--transition-smooth);
+}
+
+.venice-cta:hover {
+    background: #E8D5B7;
+    color: var(--color-navy);
+}
+
+/* Venice Showcase */
+.venice-showcase {
+    background: #F5EDE3;
+}
+
+.venice-showcase-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.venice-showcase-item {
+    overflow: hidden;
+    position: relative;
+}
+
+.venice-showcase-item img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.venice-showcase-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Venice Collection */
+.venice-collection {
+    background: #F5EDE3;
+}
+
+.venice-collection .section-label {
+    color: #B8860B;
+}
+
+.venice-collection .section-title {
+    color: #5D4E37;
+}
+
+.venice-collection .product-card {
+    background: var(--color-white);
+}
+
+.venice-collection .product-tag {
+    background: #B8860B;
+    color: var(--color-white);
+}
+
+/* Venice Manifesto */
+.venice-manifesto {
+    background: var(--color-white);
+    padding: 100px 0;
+}
+
+.venice-manifesto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.venice-manifesto-image {
+    position: relative;
+}
+
+.venice-manifesto-image img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.venice-manifesto-content {
+    padding: 60px 80px;
+}
+
+.venice-manifesto-content h3 {
+    font-size: 42px;
+    font-weight: 300;
+    color: #5D4E37;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.venice-manifesto-content p {
+    font-size: 17px;
+    line-height: 2;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Venice Responsive */
+@media (max-width: 992px) {
+    .venice-showcase-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .venice-showcase-item img {
+        height: 350px;
+    }
+
+    .venice-manifesto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .venice-manifesto-image img {
+        height: 400px;
+    }
+
+    .venice-manifesto-content {
+        padding: 50px 40px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .venice-hero-section {
+        height: 60vh;
+    }
+
+    .venice-manifesto-content {
+        padding: 40px 20px;
+    }
+
+    .venice-manifesto-content h3 {
+        font-size: 32px;
+    }
+}
+
+/* ========================================
    Manifesto Section
    ======================================== */
 
