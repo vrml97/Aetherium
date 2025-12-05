@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aetherium | Haute Parapluie - 定義您的優雅</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Serif+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 導航列 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="images/Gemini_Generated_Image_apl1wkapl1wkapl1.png" alt="Aetherium Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#story">品牌故事</a></li>
+                <li><a href="#collection">精品系列</a></li>
+                <li><a href="#craftsmanship">匠心工藝</a></li>
+                <li><a href="#contact">聯繫我們</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 購物車側邊欄 -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>購物車</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- 購物車項目會由 JavaScript 動態生成 -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>總計</span>
+                <span id="cartTotal">NT$ 0</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">前往結帳</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- 英雄區塊 -->
+    <header class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('images/Gemini_Generated_Image_nx5szanx5szanx5s.png')"></div>
+            <div class="hero-slide" style="background-image: url('images/Gemini_Generated_Image_g0guc9g0guc9g0gu.png')"></div>
+            <div class="hero-slide" style="background-image: url('images/Gemini_Generated_Image_p8f4mqp8f4mqp8f4.png')"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">AETHERIUM</h1>
+            <p class="hero-subtitle">Haute Parapluie</p>
+            <p class="hero-tagline">定義您的優雅，為您的旅途遮風擋雨</p>
+            <a href="#collection" class="hero-cta">探索系列</a>
+        </div>
+        <div class="hero-scroll">
+            <span>向下滾動</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- 品牌故事 -->
+    <section id="story" class="story-section">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-image">
+                    <img src="images/Gemini_Generated_Image_h6ro5lh6ro5lh6ro.png" alt="Aetherium 品牌故事">
+                </div>
+                <div class="story-content">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">以太之名，優雅永恆</h2>
+                    <p class="story-text">
+                        在倫敦古老鵝卵石街道上，一陣突如其來的雨，不僅僅是天氣的變化，更是命運的序曲。Aetherium 的故事，誕生於這份英倫特有的詩意與紳士風範之中。
+                    </p>
+                    <p class="story-text">
+                        「Aetherium」之名，源於古希臘語「以太」，象徵著天空的純粹、輕盈與高貴，也代表著一種無形而永恆的品質。我們深信，一把真正的奢華雨傘，不僅是擋風遮雨的工具，更是品味、身份與承諾的延伸。
+                    </p>
+                    <p class="story-quote">
+                        "Aetherium is more than just an umbrella; it's an expression of a lifestyle."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 匠心工藝 -->
+    <section id="craftsmanship" class="craft-section">
+        <div class="container">
+            <div class="craft-header">
+                <span class="section-label">Craftsmanship</span>
+                <h2 class="section-title">匠心獨運</h2>
+                <p class="section-desc">每一把 Aetherium 雨傘，都是工藝與藝術的結晶</p>
+            </div>
+            <div class="craft-grid">
+                <div class="craft-item">
+                    <div class="craft-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>珍稀實木</h3>
+                    <p>嚴選來自世界各地的珍稀實木，由經驗豐富的匠人手工雕琢成獨特的傘柄。每一道紋理、每一寸弧度，都蘊藏著自然的力量與匠心的溫度。</p>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>高科技面料</h3>
+                    <p>傘面選用高科技防潑水面料，確保在任何風雨中都能滴水不沾，卻又輕巧如無物，為您帶來極致的使用體驗。</p>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>堅固骨架</h3>
+                    <p>堅固的骨架，是風雨中屹立不搖的守護者，如同您對生活的掌控與自信，歷久彌新，永不妥協。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 形象展示 -->
+    <section class="showcase-section">
+        <div class="showcase-grid">
+            <div class="showcase-item">
+                <img src="images/Gemini_Generated_Image_1532t41532t41532.png" alt="Aetherium 形象">
+            </div>
+            <div class="showcase-item">
+                <img src="images/Gemini_Generated_Image_k0ka61k0ka61k0ka.png" alt="Aetherium 形象">
+            </div>
+            <div class="showcase-item">
+                <img src="images/Gemini_Generated_Image_igpd1ligpd1ligpd.png" alt="Aetherium 形象">
+            </div>
+        </div>
+    </section>
+
+    <!-- 產品系列 -->
+    <section id="collection" class="collection-section">
+        <div class="container">
+            <div class="collection-header">
+                <span class="section-label">Collection</span>
+                <h2 class="section-title">精品系列</h2>
+                <p class="section-desc">傳承百年歐洲精粹的經典，定義您獨特品味的象徵</p>
+            </div>
+            <div class="product-grid" id="productGrid">
+                <!-- 產品會由 JavaScript 動態生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 品牌宣言 -->
+    <section class="manifesto-section">
+        <div class="manifesto-bg" style="background-image: url('images/Gemini_Generated_Image_p9ek5p9ek5p9ek5p.png')"></div>
+        <div class="manifesto-content">
+            <h2>Define Your Elegance.<br>Protect Your Journey.</h2>
+            <p>當您手持 Aetherium 漫步於城市街頭，無論晴雨，都能從容優雅。因為您手中握的，是傳承自百年歐洲精粹的經典，是定義您獨特品味的象徵。</p>
+        </div>
+    </section>
+
+    <!-- 聯繫我們 -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Contact</span>
+                    <h2 class="section-title">聯繫我們</h2>
+                    <p>歡迎蒞臨我們的精品店，親身體驗 Aetherium 的非凡魅力。</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h4>旗艦店</h4>
+                            <p>台北市信義區松仁路100號</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>電話</h4>
+                            <p>+886 2 2720 1688</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>電子郵件</h4>
+                            <p>service@aetherium.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>營業時間</h4>
+                            <p>週一至週日 11:00 - 21:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="電子郵件" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="聯繫電話">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="您的訊息" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">送出訊息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/Gemini_Generated_Image_apl1wkapl1wkapl1.png" alt="Aetherium" class="footer-logo">
+                    <p>Aetherium，為您定義優雅，為您的旅途遮風擋雨。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速連結</h4>
+                    <ul>
+                        <li><a href="#story">品牌故事</a></li>
+                        <li><a href="#collection">精品系列</a></li>
+                        <li><a href="#craftsmanship">匠心工藝</a></li>
+                        <li><a href="#contact">聯繫我們</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>顧客服務</h4>
+                    <ul>
+                        <li><a href="#">運送資訊</a></li>
+                        <li><a href="#">退換貨政策</a></li>
+                        <li><a href="#">保固服務</a></li>
+                        <li><a href="#">常見問題</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>追蹤我們</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Aetherium. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 產品詳情彈窗 -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-image">
+                    <img src="" alt="" id="modalImage">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    <div class="modal-features" id="modalFeatures"></div>
+                    <div class="modal-actions">
+                        <div class="quantity-selector">
+                            <button class="qty-btn" id="qtyMinus">-</button>
+                            <input type="number" value="1" min="1" id="qtyInput">
+                            <button class="qty-btn" id="qtyPlus">+</button>
+                        </div>
+                        <button class="add-to-cart-btn" id="addToCartBtn">加入購物車</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
